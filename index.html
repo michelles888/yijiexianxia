@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>亿界仙侠网 - 七大神境</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+
+<header>
+  <div class="top-banner">亿界仙侠网 · 让每一个修仙梦都有归处</div>
+  <div class="header-inner">
+    
+    <a href="pages/brand.html" class="brand-entry">亿界创世录</a>
+    <form class="search-box" onsubmit="location.href='pages/search.html?q='+encodeURIComponent(this.q.value);return false;">
+      <input type="text" name="q" placeholder="书名/作者名/关键词">
+      <button type="submit" aria-label="搜索">🔍</button>
+    </form>
+    <div class="user-actions">
+      <a href="#" onclick="openAuthModal('login');return false;">登录</a>
+      <a href="#" onclick="openAuthModal('register');return false;">注册</a>
+    </div>
+  </div>
+</header>
+<nav class="main-nav">
+  <ul>
+    <li><a href="index.html" class="active">首页</a></li><li><a href="pages/reader.html" >读者中心</a></li><li><a href="pages/forum.html" >读者论坛</a></li><li><a href="pages/author-register.html" >作者中心</a></li><li><a href="pages/brand.html" >创世之约</a></li><li><a href="pages/help.html" >帮助中心</a></li><li><a href="pages/reader.html#messages" >消息中心</a></li><li><a href="pages/recharge.html" >充值中心</a></li><li><a href="pages/rankings.html" >全站排行</a></li><li><a href="pages/rankings.html#god" >封神榜</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section class="hero-logo">
+  <a href="index.html"><img src="assets/images/logo.png" alt="亿界仙侠网"></a>
+</section>
+<section class="hero">
+  <h1>七大神境</h1>
+  <p class="hero-subtitle">点击下方古镜，进入对应的神境分类</p>
+</section>
+<section class="mirrors-grid">
+    <a href="pages/category.html?realm=壹境鴻蒙古典" class="mirror-link"><img src="assets/images/mirror_壹境鴻蒙古典.png" alt="壹境鴻蒙古典"></a>
+    <a href="pages/category.html?realm=貳境紅塵煉心" class="mirror-link"><img src="assets/images/mirror_貳境紅塵煉心.png" alt="貳境紅塵煉心"></a>
+    <a href="pages/category.html?realm=叁境科儀萬化" class="mirror-link"><img src="assets/images/mirror_叁境科儀萬化.png" alt="叁境科儀萬化"></a>
+    <a href="pages/category.html?realm=肆境詭秘玄境" class="mirror-link"><img src="assets/images/mirror_肆境詭秘玄境.png" alt="肆境詭秘玄境"></a>
+    <a href="pages/category.html?realm=伍境百變弈局" class="mirror-link"><img src="assets/images/mirror_伍境百變弈局.png" alt="伍境百變弈局"></a>
+    <a href="pages/category.html?realm=陸境逍遙奇緣" class="mirror-link"><img src="assets/images/mirror_陸境逍遙奇緣.png" alt="陸境逍遙奇緣"></a>
+    <a href="pages/category.html?realm=柒境創世神話" class="mirror-link"><img src="assets/images/mirror_柒境創世神話.png" alt="柒境創世神話"></a>
+</section>
+<section style="margin-top:3rem;">
+  <h2 class="section-title">今日编辑推荐</h2>
+  <div class="card-grid">
+    
+<div class="card">
+  <a href="pages/book.html?title=萬古神帝">
+    <div class="book-cover">萬古神帝</div>
+  </a>
+  <div class="book-meta">
+    <div class="book-title">萬古神帝</div>
+    <div class="book-author">風凌天下</div>
+    
+  </div>
+</div>
+
+<div class="card">
+  <a href="pages/book.html?title=仙逆">
+    <div class="book-cover">仙逆</div>
+  </a>
+  <div class="book-meta">
+    <div class="book-title">仙逆</div>
+    <div class="book-author">耳根</div>
+    
+  </div>
+</div>
+
+<div class="card">
+  <a href="pages/book.html?title=遮天">
+    <div class="book-cover">遮天</div>
+  </a>
+  <div class="book-meta">
+    <div class="book-title">遮天</div>
+    <div class="book-author">辰東</div>
+    
+  </div>
+</div>
+
+<div class="card">
+  <a href="pages/book.html?title=我欲封天">
+    <div class="book-cover">我欲封天</div>
+  </a>
+  <div class="book-meta">
+    <div class="book-title">我欲封天</div>
+    <div class="book-author">耳根</div>
+    
+  </div>
+</div>
+
+<div class="card">
+  <a href="pages/book.html?title=完美世界">
+    <div class="book-cover">完美世界</div>
+  </a>
+  <div class="book-meta">
+    <div class="book-title">完美世界</div>
+    <div class="book-author">辰東</div>
+    
+  </div>
+</div>
+
+  </div>
+</section>
+
+</main>
+
+<div class="modal-overlay" id="authModal" style="display:none;">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>读者登录 / 注册</h3>
+      <button type="button" class="modal-close" onclick="closeAuthModal()">×</button>
+    </div>
+    <div class="modal-tabs">
+      <button type="button" class="tab active" onclick="switchAuthTab('login')">登录</button>
+      <button type="button" class="tab" onclick="switchAuthTab('register')">注册</button>
+    </div>
+    <div class="modal-body" id="loginTab">
+      <form onsubmit="event.preventDefault();closeAuthModal();alert('登录成功');">
+        <div class="form-group"><label>账号</label><input type="text" placeholder="手机号/邮箱"></div>
+        <div class="form-group"><label>密码</label><input type="password" placeholder="密码"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">登录</button>
+      </form>
+    </div>
+    <div class="modal-body" id="registerTab" style="display:none;">
+      <form onsubmit="event.preventDefault();closeAuthModal();alert('注册成功');">
+        <div class="form-group"><label>手机号</label><input type="text" placeholder="手机号"></div>
+        <div class="form-group"><label>密码</label><input type="password" placeholder="设置密码"></div>
+        <div class="form-group"><label>确认密码</label><input type="password" placeholder="确认密码"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">注册</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-column">
+      <h4>平台</h4>
+      <a href="index.html">首页</a>
+      <a href="pages/rankings.html">全站排行</a>
+      <a href="pages/brand.html">亿界创世录</a>
+      <a href="pages/ai-assistant.html">AI 助手</a>
+    </div>
+    <div class="footer-column">
+      <h4>创作</h4>
+      <a href="pages/author-register.html">作者注册</a>
+      <a href="pages/author-dashboard.html">作家后台</a>
+      <a href="pages/forum.html">读者论坛</a>
+    </div>
+    <div class="footer-column">
+      <h4>服务</h4>
+      <a href="pages/reader.html">读者中心</a>
+      <a href="pages/recharge.html">充值中心</a>
+      <a href="pages/help.html">帮助中心</a>
+    </div>
+    <div class="footer-column">
+      <h4>关于</h4>
+      <a href="pages/brand.html">品牌故事</a>
+      <a href="pages/help.html">联系我们</a>
+      <a href="pages/help.html">用户协议</a>
+    </div>
+  </div>
+  <div class="copyright">© 2026 亿界仙侠网 · 所有权利保留</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
